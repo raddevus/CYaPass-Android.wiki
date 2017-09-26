@@ -7,5 +7,5 @@
 ***
 # 2017-09-26 Backlog
 * Convert text file which contains SiteKeys (SiteInfo in Android) to JSON
-This needs to auto-convert the file if necessary and not convert it if it isn't.`<br/>`
+This needs to auto-convert the file if necessary and not convert it if it isn't.<br/>
 That reminds me! When the user installs the new version the old SiteKeys are going to be lost.  I need a way to resolve that issue.
