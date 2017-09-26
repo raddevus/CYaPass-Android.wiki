@@ -2,5 +2,10 @@
 * I'm going to use this wiki as a way to create my backlog of work.
 * I will attempt to keep it up to date as I complete work on each backlog item in my sprints.
 * I will also attempt to show which Items I am working on in my current sprint.
+* I will date-stamp lists and work and keep most recent work at the top of this page.
 
-
+***
+# 2017-09-26 Backlog
+* Convert text file which contains SiteKeys (SiteInfo in Android) to JSON
+This needs to auto-convert the file if necessary and not convert it if it isn't.`<br/>`
+That reminds me! When the user installs the new version the old SiteKeys are going to be lost.  I need a way to resolve that issue.
