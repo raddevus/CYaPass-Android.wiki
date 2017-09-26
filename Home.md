@@ -12,4 +12,4 @@ This needs to auto-convert the file if necessary and not convert it if it isn't.
 That reminds me! When the user installs the new version the old SiteKeys are going to be lost.  I need a way to resolve that issue.
 * **[X]** Rename SiteInfo class to SiteKey to match Windows and iOS projects.</span>
 * [] Add new properties to SiteKey class which are used to track values for site requirements (add uppercase, add special chars, set maxlength)
-
+* [] add checkbox items (uppercase, special chars, max length) etc on popup Add SiteKey dialog so user can set site requirements when creating a new Site Key -- similar to how it is done on Windows app.
