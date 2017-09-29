@@ -15,7 +15,9 @@ Much of the functionality for Edit Site Keys is now available, but it is still b
 The working code is still in the branch (AddSiteReqsAndJson).<br/>
 ## More Backlog Items
 [] Must sort SiteKeys in Spinner -- first sort them simply alphabetically but later allow the user to move them around in the list.<br/>
-
+[] Seems like changes to uppercase and specialchars get saved but maxlength changes are not saving properly<br/>
+[] Insure that password is auto re-generated when user makes changes to site key reqs.<br/>
+[] 
 ***
 # 2017-09-26 Backlog
 * **[X]** Convert text file which contains SiteKeys (SiteInfo in Android) to JSON <br/>
