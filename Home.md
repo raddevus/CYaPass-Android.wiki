@@ -5,6 +5,17 @@
 * I will date-stamp lists and work and keep most recent work at the top of this page.
 * Items marked with [X] are completed [-] are in process or partially complete, [ ] not currently being worked on
 
+
+***
+# 2017-09-29 Backlog
+Lot's of work yesterday (09/28) because I got a bit stuck on the Edit Site piece.  Running on GenyMotion emulator and local emulator and having difficulties in both places.  The GenyMotion emulator accepts clicks in odd places (not quite on target).  Also onLongHold event on Spinner was working oddly.  Also discovered that much functionality that is assumed to be in Spinner is not actually there.  Documented this on SO : [Android Studio Code Completion Provides methods not available](https://stackoverflow.com/questions/46470973/why-does-android-studio-code-completion-display-methods-which-are-not-valid-for)
+<br/>
+## Need to clean up bugs
+Much of the functionality for Edit Site Keys is now available, but it is still buggy and doesn't work quite right.
+The working code is still in the branch (AddSiteReqsAndJson).<br/>
+## More Backlog Items
+[] Must sort SiteKeys in Spinner -- first sort them simply alphabetically but later allow the user to move them around in the list.<br/>
+
 ***
 # 2017-09-26 Backlog
 * **[X]** Convert text file which contains SiteKeys (SiteInfo in Android) to JSON <br/>
@@ -13,4 +24,4 @@ That reminds me! When the user installs the new version the old SiteKeys are goi
 **2017-09-27** Completed conversion to JSON. However, there is no good way to convert the user's old keys.  This is a breaking change to those users and they will lose their keys.  It's unfortunate and really caused by my rush and bad decision to save sitekeys as comma-delimited strings.  
 * **[X]** Rename SiteInfo class to SiteKey to match Windows and iOS projects.</span>
 * **[X]** Add new properties to SiteKey class which are used to track values for site requirements (add uppercase, add special chars, set maxlength)  **2017-09-26** These have been added but values aren't set in them yet.  THey do get written to JSON and now the JSON matches the Windows JSON exactly.
-* **[-]** add checkbox items (uppercase, special chars, max length) etc on popup Add SiteKey dialog so user can set site requirements when creating a new Site Key -- similar to how it is done on Windows app. **2017-09-27**  I've added these to the dialog box but they aren't wired up yet so not complete as of now.
+* **[X]** add checkbox items (uppercase, special chars, max length) etc on popup Add SiteKey dialog so user can set site requirements when creating a new Site Key -- similar to how it is done on Windows app. **2017-09-27**  I've added these to the dialog box but they aren't wired up yet so not complete as of now. 
