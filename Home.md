@@ -17,7 +17,11 @@ The working code is still in the branch (AddSiteReqsAndJson).<br/>
 [] Must sort SiteKeys in Spinner -- first sort them simply alphabetically but later allow the user to move them around in the list.<br/>
 [] Seems like changes to uppercase and specialchars get saved but maxlength changes are not saving properly<br/>
 [] Insure that password is auto re-generated when user makes changes to site key reqs.<br/>
-[] 
+[] Need to change package namespace for two major reasons*
+
+### *Two Reasons to Change Package Namespace
+1. I seem to have lost my original private certificate I used to deploy the original C'YaPass on Google Play.
+2. This will be a breaking release since it will overwrite the User Prefs file where the Site Keys were originally stored as plaintext (now stored in JSON). If I release it as the same package name it may overwrite those values and user would lose them. Changing package name should allow the user to install the newest version and then remove the old one after they've gotten their site keys.  THis is a challenge because User Prefs is a protected area that no other app can read from.
 ***
 # 2017-09-26 Backlog
 * **[X]** Convert text file which contains SiteKeys (SiteInfo in Android) to JSON <br/>
